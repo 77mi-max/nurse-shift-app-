@@ -1,0 +1,8 @@
+{
+  "name": "シフト管理",
+  "short_name": "Shift",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#007aff"
+}
